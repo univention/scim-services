@@ -11,11 +11,11 @@ dependencies = [
     "uvicorn>=0.51.0",
     "lancelog>=0.3.4",
     "scim2-models>=0.12.2,<0.13.0",
-    "pydantic>=2.10.6,<2.13",
+    "pydantic>=2.14.4,<2.15",
     "dependency-injector>=4.49.1",
     "requests>=2.34.2",
     "jwcrypto>=1.5.8",
-    "udm-rest-api-client[async]==0.0.4",
+    "udm-rest-api-client[async]==0.2.0",
     "aiohttp>=3.14.3",
     "scim-udm-transformer-lib",
     "asgi-correlation-id>=5.0.1",
@@ -33,7 +33,7 @@ dev = [
     "pytestarch>=4.0.1",
     "requests>=2.34.2",
     "requests-mock>=1.12.1",
-    "scim2-client[httpx2]>=0.13.2,<0.14.0",
+    "scim2-client[httpx2]>=0.14.1,<0.15.0",
     "httpx2>=2.13.1,<3",
 ]
 

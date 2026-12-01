@@ -6,13 +6,13 @@ name = "scim-client"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
-    "pydantic>=2.10.6,<2.13",
+    "pydantic>=2.14.4,<2.15",
     "udm-rest-api-client[async]>=0.0.2",
     "scim-udm-transformer-lib",
     "error-handling",
     "lancelog>=0.3.4",
     "nubus-provisioning-consumer>=0.54.0",
-    "scim2-client[httpx2]>=0.13.2,<0.14.0",
+    "scim2-client[httpx2]>=0.14.1,<0.15.0",
     "icecream>=2.2.0",
     "udm-rest-api-client>=0.0.2",
     "ldap3>=2.9.1",
