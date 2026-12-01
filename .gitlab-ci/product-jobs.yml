@@ -10,7 +10,7 @@ include:
       - "jobs/check-debian-updates.yaml"
       - "templates/compose-test.yaml"
 
-  - component: "$CI_SERVER_FQDN/univention/dev/nubus-for-k8s/common-ci/vul-man@v1.72.0"
+  - component: "$CI_SERVER_FQDN/univention/dev/nubus-for-k8s/common-ci/vul-man@v1.73.1"
     inputs:
       helm_chart_name: "scim-client"
       helm_values: "--helm-values ${CI_PROJECT_DIR}/helm/scim-client/linter_values.yaml"
@@ -108,7 +108,7 @@ test-scim2-compliance:
 
 test-helm-charts:
   stage: test
-  image: gitregistry.knut.univention.de/univention/dev/nubus-for-k8s/common-helm/testrunner:0.29.10@sha256:5cba2a8fc4c6d5fa82bcec177ad433ab74695b4e02b2a2e9ed9b53c734b34dbf
+  image: gitregistry.knut.univention.de/univention/dev/nubus-for-k8s/common-helm/testrunner:0.30.1@sha256:c11f2d5210be69da131df071a442bfef55ff5892734b33718523579a74193602
   script:
     - helm dep build helm/scim-server
     - helm dep build helm/scim-client
@@ -171,7 +171,7 @@ sonarqube-scan:
     #- test-scim-client
   when: always # Runs the job even if a earlier job in the stage fails.
   image:
-      name: ${CI_DEPENDENCY_PROXY_GROUP_IMAGE_PREFIX}/sonarsource/sonar-scanner-cli:11
+      name: ${CI_DEPENDENCY_PROXY_GROUP_IMAGE_PREFIX}/sonarsource/sonar-scanner-cli:11@sha256:46341f2c2dc560381414e90347885f5cddc716db080adcbafc1cac13e1473094
       entrypoint: [""]
   variables:
     SONAR_USER_HOME: "${CI_PROJECT_DIR}/.sonar"  # Defines the location of the analysis task cache

@@ -3,7 +3,7 @@
 
 services:
   core:
-    image: yuzutech/kroki
+    image: yuzutech/kroki@sha256:e8860a4abf233b706e8979e54266599713f254a7e695ff927c85f0c7043e34ab
     depends_on:
       - mermaid
     environment:
@@ -11,7 +11,7 @@ services:
     ports:
       - "8000:8000"
   mermaid:
-    image: yuzutech/kroki-mermaid
+    image: yuzutech/kroki-mermaid@sha256:9298dda96596faee954ae734361061c04ef675247ae3eb9cf37b6c48ab3271d4
     ports:
       - "8002:8002"
 #  bpmn:

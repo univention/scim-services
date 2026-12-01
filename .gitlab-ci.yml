@@ -22,7 +22,7 @@
 
 include:
   - project: "univention/dev/nubus-for-k8s/common-ci"
-    ref: "v1.72.0"
+    ref: "v1.73.1"
     file:
       - "defaults/stages.yaml"
       - "defaults/nubus-workflow.yaml"
@@ -47,7 +47,7 @@ lint-pre-commit:
 generate-docs-pipeline-config:
   stage: prepare
   image:
-    name: docker-registry.knut.univention.de/knut/deb-builder@sha256:b1b9f7be8795fbc3e920d9a4bb2f7dddce85d032a06d0d885a78bf5a39222c7d
+    name: docker-registry.knut.univention.de/knut/deb-builder@sha256:a751871efeca55e56aaed9808206701c38a9e66b5b81c32ae78c70bac1e8f966
     entrypoint: [""]
   script:
     - >
