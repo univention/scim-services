@@ -47,7 +47,7 @@ lint-pre-commit:
 generate-docs-pipeline-config:
   stage: prepare
   image:
-    name: docker-registry.knut.univention.de/knut/deb-builder@sha256:1fb6b7c908a9bc40f86d6ce424cefe7cab4d389390bfa00e0a638e8a687f4dee
+    name: docker-registry.knut.univention.de/knut/deb-builder@sha256:72ffe18f46c04f5a8b9f484c8c20e6dae5949bb73746f78a0a35d6e04c544aef
     entrypoint: [""]
   script:
     - >
